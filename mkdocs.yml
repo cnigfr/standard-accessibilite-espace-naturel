@@ -1,0 +1,27 @@
+site_name: Kit de démarrage du projet Accessibilité du Cheminement en Espace naturel (ACEN)
+theme:
+  name: material
+  language: fr
+  features:
+    - navigation.tabs
+    - search.suggest
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Passer au mode sombre
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Passer au mode clair
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Accueil: index.md
