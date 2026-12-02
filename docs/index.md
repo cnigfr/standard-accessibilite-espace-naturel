@@ -18,23 +18,23 @@ Choisissez une rubrique pour démarrer :
 
     ---
 
-    Personnalisez les paramètres et les options avancées.
+    Le document de référence.
 
     [:octicons-arrow-right-24: Configurer](standard.md)
 
--   :material-book-open-variant:{ .lg .middle } __Guide d'utilisation__
+-   :material-book-open-variant:{ .lg .middle } __Bonjour Marie__
 
     ---
 
-    Découvrez toutes les fonctionnalités pas à pas.
+    Découvrez qui est réellement la Cheffe de projet ACEN.
 
     [:octicons-arrow-right-24: Explorer](utilisation.md)
 
--   :material-frequently-asked-questions:{ .lg .middle } __FAQ & Support__
+-   :material-frequently-asked-questions:{ .lg .middle } __Gabarit et jeux-test__
 
     ---
 
-    Trouvez des réponses aux questions les plus fréquentes.
+    Plongez dans les données, frissons garantis et voyage sans retour !
 
     [:octicons-arrow-right-24: Consulter](faq.md)
 
