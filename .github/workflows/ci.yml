@@ -1,0 +1,23 @@
+name: Déploiement MkDocs
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configuration de Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: 3.x
+      - name: Installation des dépendances
+        run: pip install mkdocs-material
+      - name: Déploiement sur GitHub Pages
+        run: mkdocs gh-deploy --force
