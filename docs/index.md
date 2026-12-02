@@ -2,10 +2,6 @@
 
 Ceci est la page d'accueil du **kit de démarrage ACEN**.
 
-!!! tip "Astuce"
-    Vous pouvez modifier cette page directement depuis GitHub en cliquant sur l'icône crayon !
-
-
 Choisissez une rubrique pour démarrer :
 
 <div class="grid cards" markdown>
@@ -14,7 +10,7 @@ Choisissez une rubrique pour démarrer :
 
     ---
 
-   Une vision d'ensemble du standard
+    Une vision d'ensemble du standard
 
     [:octicons-arrow-right-24: Commencer](notice.md)
 
@@ -43,4 +39,7 @@ Choisissez une rubrique pour démarrer :
     [:octicons-arrow-right-24: Consulter](faq.md)
 
 </div>
+
+!!! tip "Astuce"
+    Vous pouvez modifier cette page directement depuis GitHub en cliquant sur l'icône crayon !
 
