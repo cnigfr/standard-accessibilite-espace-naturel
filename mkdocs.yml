@@ -8,12 +8,12 @@ theme:
     - content.code.copy
   palette:
     - scheme: default
-      primary: indigo
+      primary: green
       toggle:
         icon: material/brightness-7
         name: Passer au mode sombre
     - scheme: slate
-      primary: indigo
+      primary: green
       toggle:
         icon: material/brightness-4
         name: Passer au mode clair
