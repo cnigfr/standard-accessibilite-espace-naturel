@@ -2,18 +2,24 @@ site_name: Kit de démarrage du projet Accessibilité du Cheminement en Espace n
 theme:
   name: material
   language: fr
+  icon:
+    logo: material/book-open-page-variant
   features:
     - navigation.tabs
+    - navigation.top       # Bouton "Retour en haut"
     - search.suggest
+    - search.highlight
     - content.code.copy
   palette:
     - scheme: default
       primary: green
+      accent: blue
       toggle:
         icon: material/brightness-7
         name: Passer au mode sombre
     - scheme: slate
       primary: green
+      accent: blue
       toggle:
         icon: material/brightness-4
         name: Passer au mode clair
@@ -22,6 +28,13 @@ markdown_extensions:
   - admonition
   - pymdownx.details
   - pymdownx.superfences
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.tabbed:
+      alternate_style: true
 
 nav:
   - Accueil: index.md
