@@ -2,7 +2,7 @@
 
 <div class="grid cards" markdown>
 
--   :material-rocket-launch:{ .lg .middle } __Notice descriptive du standard CNIG ACEN__
+-   :material-rocket-launch:{ .lg .middle } __Notice du standard CNIG ACEN__
 
     ---
 
