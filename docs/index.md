@@ -6,7 +6,7 @@
 
     ---
 
-    Une vision d'ensemble du standard
+    Vision d'ensemble du standard
 
     [:octicons-arrow-right-24: Découvrir](https://cnig.gouv.fr/IMG/pdf/260928_note_de_presentation_standard_cnig_acen_v2026-09.pdf)
 
@@ -14,7 +14,7 @@
 
     ---
 
-    Le document de référence.
+    Document de référence.
 
     [:octicons-arrow-right-24: Approfondir](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)
 
