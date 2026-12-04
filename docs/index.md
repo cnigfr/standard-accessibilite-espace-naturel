@@ -1,8 +1,4 @@
-# Bienvenue sur la documentation
-
-Ceci est la page d'accueil du **kit de démarrage ACEN**.
-
-Choisissez une rubrique pour démarrer :
+# Kit de démarrage ACEN
 
 <div class="grid cards" markdown>
 
