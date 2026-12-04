@@ -8,7 +8,7 @@
 
     Une vision d'ensemble du standard
 
-    [:octicons-arrow-right-24: Commencer](https://cnig.gouv.fr/IMG/pdf/260928_note_de_presentation_standard_cnig_acen_v2026-09.pdf)
+    [:octicons-arrow-right-24: Découvrir](https://cnig.gouv.fr/IMG/pdf/260928_note_de_presentation_standard_cnig_acen_v2026-09.pdf)
 
 -   :material-cog:{ .lg .middle } __Le standard CNIG ACEN__
 
