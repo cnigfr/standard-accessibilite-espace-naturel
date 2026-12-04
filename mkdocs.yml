@@ -38,3 +38,7 @@ markdown_extensions:
 
 nav:
   - Accueil: index.md
+
+extra_css:
+  - stylesheets/extra.css
+
