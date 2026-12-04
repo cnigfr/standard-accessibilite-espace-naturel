@@ -18,6 +18,22 @@
 
     [:octicons-arrow-right-24: Approfondir](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)
 
+-   :material-book-open-variant:{ .lg .middle } __Le prototype__
+
+    ---
+
+    Prototype sur Le Sentier didactique du Bois de la Fontaine
+
+    [:octicons-arrow-right-24: Découvrir](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement)
+
+-   :material-book-open-variant:{ .lg .middle } __Gabarit Géopackage__
+
+    ---
+
+    Gabarit v2026-11
+
+    [:octicons-arrow-right-24: Utiliser](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)    
+
 -   :material-cog:{ .lg .middle } __Bonjour Marie__
 
     ---
@@ -37,5 +53,5 @@
 </div>
 
 !!! tip "Astuce"
-    Vous pouvez modifier cette page directement depuis GitHub en cliquant sur l'icône crayon !
+    Ceci est un exemple d'astuce
 
