@@ -2,13 +2,13 @@
 
 <div class="grid cards" markdown>
 
--   :material-rocket-launch:{ .lg .middle } __Notice du standard CNIG ACEN__
+-   :material-rocket-launch:{ .lg .middle } __Présentation générale du standard CNIG ACEN__
 
     ---
 
     Une vision d'ensemble du standard
 
-    [:octicons-arrow-right-24: Commencer](notice.md)
+    [:octicons-arrow-right-24: Commencer](https://cnig.gouv.fr/IMG/pdf/260928_note_de_presentation_standard_cnig_acen_v2026-09.pdf)
 
 -   :material-cog:{ .lg .middle } __Le standard CNIG ACEN__
 
