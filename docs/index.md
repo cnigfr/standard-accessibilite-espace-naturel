@@ -24,13 +24,13 @@
 
     Prototype sur Le Sentier didactique du Bois de la Fontaine
 
+    ![Aperçu](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement/260529_Prototype%20projet%20QGIS%20ACEN%20avec%20cheminement.png?raw=true)
+
     [:octicons-arrow-right-24: Découvrir](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement)
 
 -   :material-book-open-variant:{ .lg .middle } __Gabarit Géopackage__
 
     ---
-
-    ![Aperçu](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement/260529_Prototype%20projet%20QGIS%20ACEN%20avec%20cheminement.png?raw=true)
 
     Gabarit v2026-11
 
