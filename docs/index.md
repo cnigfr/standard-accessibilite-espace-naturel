@@ -30,6 +30,8 @@
 
     ---
 
+    ![Aperçu](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement/260529_Prototype%20projet%20QGIS%20ACEN%20avec%20cheminement.png?raw=true)
+
     Gabarit v2026-11
 
     [:octicons-arrow-right-24: Utiliser](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)    
