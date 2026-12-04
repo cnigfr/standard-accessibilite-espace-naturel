@@ -34,21 +34,21 @@
 
     [:octicons-arrow-right-24: Utiliser](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)    
 
--   :material-cog:{ .lg .middle } __Bonjour Marie__
+-   :material-cog:{ .lg .middle } __Jeu-test : Pointe de Suzac__
 
     ---
 
-    Découvrez qui est réellement la Cheffe de projet ACEN.
+    Jeu-test : Pointe de Suzac
 
-    [:octicons-arrow-right-24: Explorer](utilisation.md)
+    [:octicons-arrow-right-24: Découvrir](utilisation.md)
 
--   :material-frequently-asked-questions:{ .lg .middle } __Gabarit et jeux-test__
+-   :material-frequently-asked-questions:{ .lg .middle } __Jeu-test : Loix__
 
     ---
 
-    Plongez dans les données, frissons garantis et voyage sans retour !
+    Jeu-test : Loix
 
-    [:octicons-arrow-right-24: Consulter](faq.md)
+    [:octicons-arrow-right-24: Découvrir](faq.md)
 
 </div>
 
