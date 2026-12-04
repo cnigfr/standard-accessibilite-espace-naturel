@@ -38,9 +38,11 @@
 
     ---
 
+    ![Aperçu](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/261127_Conservatoire_du_littoral_Suzac/261130_CONS_LITT_ACEN_SUZAC.png?raw=true)
+
     Jeu-test : Pointe de Suzac
 
-    [:octicons-arrow-right-24: Découvrir](utilisation.md)
+    [:octicons-arrow-right-24: Découvrir](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/261127_Conservatoire_du_littoral_Suzac)
 
 -   :material-frequently-asked-questions:{ .lg .middle } __Jeu-test : Loix__
 
@@ -54,4 +56,7 @@
 
 !!! tip "Astuce"
     Ceci est un exemple d'astuce
+
+
+    
 
