@@ -1,3 +1,3 @@
-# Jeu de données du Conservatoire d littoral sur la point de Suzac
+# Jeu de données du Conservatoire du littoral sur la pointe de Suzac
 
-<à renseigner>
+_<à renseigner>_
