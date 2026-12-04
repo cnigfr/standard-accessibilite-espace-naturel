@@ -10,7 +10,7 @@
 
     [:octicons-arrow-right-24: Découvrir](https://cnig.gouv.fr/IMG/pdf/260928_note_de_presentation_standard_cnig_acen_v2026-09.pdf)
 
--   :material-cog:{ .lg .middle } __Le standard CNIG ACEN__
+-   :material-book-open-variant:{ .lg .middle } __Le standard CNIG ACEN__
 
     ---
 
@@ -18,7 +18,7 @@
 
     [:octicons-arrow-right-24: Approfondir](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)
 
--   :material-book-open-variant:{ .lg .middle } __Bonjour Marie__
+-   :material-cog:{ .lg .middle } __Bonjour Marie__
 
     ---
 
