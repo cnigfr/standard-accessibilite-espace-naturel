@@ -28,7 +28,7 @@
 
     [:octicons-arrow-right-24: Découvrir](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement)
 
--   :material-book-open-variant:{ .lg .middle } __Gabarit Géopackage__
+-   :material-frequently-asked-questions:{ .lg .middle } __Gabarit Géopackage__
 
     ---
 
