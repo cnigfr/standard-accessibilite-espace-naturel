@@ -6,6 +6,9 @@
 
     ---
 
+    <img width="579" height="580" alt="2026-12-07_150835" src="https://github.com/user-attachments/assets/032228ea-fae0-47e5-8d1f-83fcb5fafdf6" />
+
+
     Vue d'ensemble du standard
     
 
