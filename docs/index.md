@@ -4,17 +4,12 @@
 
 -   :material-rocket-launch:{ .lg .middle } [__Présentation générale du standard__](https://cnig.gouv.fr/IMG/pdf/260928_note_de_presentation_standard_cnig_acen_v2026-09.pdf)
 
-    ---
-
     <img width="440" height="440" alt="2026-12-07_150835" src="https://github.com/user-attachments/assets/032228ea-fae0-47e5-8d1f-83fcb5fafdf6" />
-
 
     
     
 
 -   :material-book-open-variant:{ .lg .middle } [__Standard CNIG ACEN__](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)
-
-    ---
 
     <img width="305" height="439" alt="261207_Couverture_Standard_CNIG_ACEN_v2026-09" src="https://github.com/user-attachments/assets/20ed1ea8-0ba5-4f66-ba8b-6c6c3222a2b6" />
 
