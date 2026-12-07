@@ -35,9 +35,10 @@
 
     
 
--   :material-frequently-asked-questions:{ .lg .middle } __Jeu-test : Loix__
+-   :material-frequently-asked-questions:{ .lg .middle } [__Jeu-test : Loix__](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/261127_Conservatoire_du_littoral_Loix)
 
- 
+    <img width="1411" height="826" alt="261127_CONS_LITT_ACEN_LOIX" src="https://github.com/user-attachments/assets/d5289768-6ea0-4e45-bcb3-abbcea8b4be1" />
+
 
 
 </div>
