@@ -16,7 +16,7 @@
 
     ---
 
-    <img width="254" height="366" alt="261207_Couverture_Standard_CNIG_ACEN_v2026-09" src="https://github.com/user-attachments/assets/20ed1ea8-0ba5-4f66-ba8b-6c6c3222a2b6" />
+    <img width="305" height="439" alt="261207_Couverture_Standard_CNIG_ACEN_v2026-09" src="https://github.com/user-attachments/assets/20ed1ea8-0ba5-4f66-ba8b-6c6c3222a2b6" />
 
 
     Document de référence.
