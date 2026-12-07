@@ -4,7 +4,7 @@
 _<à renseigner>_
 
 ## Aperçu
-![Loix](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/261127_Conservatoire_du_littoral_Suzac/261130_CONS_LITT_ACEN_SUZAC.png?raw=true)
+![Loix](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/261127_Conservatoire_du_littoral_Loix/261127_CONS_LITT_ACEN_LOIX.png?raw=true)
 
 ## Utilisation
 - prérequis : le logiciel SIG QGIS est installé
