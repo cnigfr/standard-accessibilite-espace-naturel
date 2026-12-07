@@ -44,13 +44,13 @@
 
     ![Aperçu](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/261127_Conservatoire_du_littoral_Suzac/261130_CONS_LITT_ACEN_SUZAC.png?raw=true)
 
-    Jeu-test : Pointe de Suzac
+    
 
 -   :material-frequently-asked-questions:{ .lg .middle } __Jeu-test : Loix__
 
     ---
 
-    Jeu-test : Loix
+    
 
 
 </div>
