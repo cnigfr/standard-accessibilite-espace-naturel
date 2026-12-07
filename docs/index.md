@@ -21,14 +21,14 @@
 
     
 
--   :material-book-open-variant:{ .lg .middle } [__Prototype du Bois de la Fontaine__](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement)
+-   :material-book-open-variant:{ .lg .middle } [__Prototype sur le sentier du Bois de la Fontaine__](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement)
 
     ---
 
     ![Aperçu](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement/260529_Prototype%20projet%20QGIS%20ACEN%20avec%20cheminement.png?raw=true)
 
 
-    Prototype sur Le Sentier didactique du Bois de la Fontaine
+    
 
 
 -   :material-frequently-asked-questions:{ .lg .middle } [__Gabarit Géopackage__](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)
