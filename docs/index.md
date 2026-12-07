@@ -18,7 +18,7 @@
     <img width="254" height="366" alt="261207_Couverture_Standard_CNIG_ACEN_v2026-09" src="https://github.com/user-attachments/assets/20ed1ea8-0ba5-4f66-ba8b-6c6c3222a2b6" />
 
 
--   :material-book-open-variant:{ .lg .middle } __Prototype__
+-   :material-book-open-variant:{ .lg .middle } [__Prototype__](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement)
 
     ---
 
@@ -26,17 +26,15 @@
 
     ![Aperçu](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement/260529_Prototype%20projet%20QGIS%20ACEN%20avec%20cheminement.png?raw=true)
 
-    [:octicons-arrow-right-24: Découvrir](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement)
 
--   :material-frequently-asked-questions:{ .lg .middle } __Gabarit Géopackage__
+-   :material-frequently-asked-questions:{ .lg .middle } [__Gabarit Géopackage__](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)
 
     ---
 
     Gabarit v2026-11
 
-    [:octicons-arrow-right-24: Utiliser](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)    
 
--   :material-cog:{ .lg .middle } __Jeu-test : Pointe de Suzac__
+-   :material-cog:{ .lg .middle } [__Jeu-test : Pointe de Suzac__](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/261127_Conservatoire_du_littoral_Suzac)
 
     ---
 
@@ -44,15 +42,12 @@
 
     Jeu-test : Pointe de Suzac
 
-    [:octicons-arrow-right-24: Découvrir](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/261127_Conservatoire_du_littoral_Suzac)
-
 -   :material-frequently-asked-questions:{ .lg .middle } __Jeu-test : Loix__
 
     ---
 
     Jeu-test : Loix
 
-    [:octicons-arrow-right-24: Découvrir](faq.md)
 
 </div>
 
