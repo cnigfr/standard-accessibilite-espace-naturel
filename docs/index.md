@@ -24,7 +24,7 @@
     
 
 
--   :material-frequently-asked-questions:{ .lg .middle } [__Gabarit Géopackage__](https://cnig.gouv.fr/IMG/pdf/260930_standard_cnig_accessibilite_cheminement_espace_naturel_v2026-09.pdf)
+-   :material-frequently-asked-questions:{ .lg .middle } [__Gabarit Géopackage__](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/261127_Conservatoire_du_littoral_GPKG)
 
     <img width="332" height="416" alt="261207_Icone_GPKG" src="https://github.com/user-attachments/assets/f68cc0de-a2e4-48d8-953a-2202ead11af8" />
 
