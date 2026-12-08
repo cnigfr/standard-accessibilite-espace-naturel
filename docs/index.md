@@ -16,7 +16,7 @@
 
     
 
--   :material-frequently-asked-questions:{ .lg .middle } [__Prototype : Bois de la Fontaine__](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement)
+-   :material-map:{ .lg .middle } [__Prototype : Bois de la Fontaine__](https://github.com/cnigfr/standard-accessibilite-espace-naturel/tree/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement)
 
     ![Aperçu](https://github.com/cnigfr/standard-accessibilite-espace-naturel/blob/master/ressources/260529_Prototype%20QGIS%20ACEN%20avec%20cheminement/260529_Prototype%20projet%20QGIS%20ACEN%20avec%20cheminement.png?raw=true)
 
@@ -45,7 +45,7 @@
 </div>
 
 !!! tip "Astuce"
-    Ceci est un exemple d'astuce
+    Ceci est un exemple d'astuce material-frequently-asked-questions
 
 
     
