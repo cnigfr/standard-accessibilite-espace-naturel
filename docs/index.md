@@ -46,8 +46,6 @@
 
 !!! tip "Astuce"
     Ceci est un exemple d'astuce
-    material-rocket-launch 
-    material-frequently-asked-questions
 
 
     
